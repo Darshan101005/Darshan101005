@@ -24,7 +24,6 @@
 ```
 NAME     ::  Darshan V
 ROLE     ::  Full-Stack Developer · Security Researcher · Tech Builder
-BASE     ::  Chennai, India
 STATUS   ::  Open for Freelance & Collaboration
 ```
 
