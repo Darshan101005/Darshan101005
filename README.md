@@ -10,8 +10,6 @@
 [![Bugcrowd](https://img.shields.io/badge/Bugcrowd-F26822?style=for-the-badge&logo=bugcrowd&logoColor=white)](https://bugcrowd.com/Darshan_101005)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Darshan_101005)
 
-![Profile Views](https://komarev.com/ghpvc/?username=Darshan101005&color=00ff41&style=for-the-badge&label=PROFILE+VIEWS)
-
 </div>
 
 ---
