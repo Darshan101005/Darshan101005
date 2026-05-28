@@ -131,9 +131,7 @@ Building intelligent automation tools, data pipelines, and utility scripts to st
 
 <img width="60%" src="https://github-readme-streak-stats.herokuapp.com/?user=Darshan101005&theme=dark&background=0d1117&border=00ff41&ring=00ff41&fire=ff8c00&currStreakLabel=00ff41&sideLabels=c9d1d9&dates=8b949e&stroke=00ff41"/>
 
-<img width="60%" src="https://github-readme-activity-graph.vercel.app/graph?username=Darshan101005&bg_color=0d1117&color=00ff41&line=39ff14&point=ff8c00&area_color=003300&area=true&border_color=00ff41"/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=Darshan101005&theme=matrix&no-frame=false&margin-w=8&row=1&column=7" width="100%"/>
+<img width="60%" src="https://github-readme-activity-graph.vercel.app/graph?username=Darshan101005&bg_color=0d1117&color=00ff41&line=39ff14&point=ff8c00&area_color=003300&area=true&border_color=00ff41&v=v1"/>
 
 </div>
 
