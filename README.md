@@ -73,6 +73,12 @@ Building intelligent automation tools, data pipelines, and utility scripts to st
 
 ---
 
+## `> ls ./featured-projects`
+
+**[Blood Compiler](https://bloodcompiler.devs.dev)** — Online compiler for the Blood programming language. Write, run, check and test Blood code fully in the browser with WebAssembly, no install needed.
+
+---
+
 ## `> cat stack.conf`
 
 <div align="center">
