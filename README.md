@@ -77,6 +77,8 @@ Building intelligent automation tools, data pipelines, and utility scripts to st
 
 **[Blood Compiler](https://bloodcompiler.devs.dev)** — Online compiler for the Blood programming language. Write, run, check and test Blood code fully in the browser with WebAssembly, no install needed.
 
+**[Prepress](https://tryprepress.xyz)** — Check your thesis or project report before printing. Upload a PDF, DOCX or photo, see margin, page size and image problems, preview the bound book in 3D, and get an Auto-Fix corrected PDF.
+
 ---
 
 ## `> cat stack.conf`
